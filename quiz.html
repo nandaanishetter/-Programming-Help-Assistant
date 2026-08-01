@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Programming Quiz</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>💻 PHA</h2>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+
+<a href="topics.html">📚 Topics</a>
+
+<a href="history.html">📜 History</a>
+
+<a href="quiz.html">📝 Quiz</a>
+
+<a href="profile.html">👤 Profile</a>
+
+<a href="about.html">ℹ About</a>
+
+<a href="#" onclick="logout()">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<h1>📝 Programming Quiz</h1>
+
+<div class="quiz-card">
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<h2 id="questionNo">
+Question 1 / 10
+</h2>
+
+<h3 id="question">
+Loading Question...
+</h3>
+
+<div class="options">
+
+<button class="option" onclick="checkAnswer(this)"></button>
+
+<button class="option" onclick="checkAnswer(this)"></button>
+
+<button class="option" onclick="checkAnswer(this)"></button>
+
+<button class="option" onclick="checkAnswer(this)"></button>
+
+</div>
+
+<button id="nextBtn" onclick="nextQuestion()">
+
+Next →
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/quiz.js"></script>
+
+</body>
+</html>

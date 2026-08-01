@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is HTML?",
+    "answer": "HTML stands for HyperText Markup Language. It is used to create web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS stands for Cascading Style Sheets. It is used to style web pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a scripting language used to make web pages interactive."
+  },
+  {
+    "question": "What is Node.js?",
+    "answer": "Node.js is a JavaScript runtime used to build backend applications."
+  },
+  {
+    "question": "What is Express.js?",
+    "answer": "Express.js is a framework for building web applications with Node.js."
+  },
+  {
+    "question": "What is JSON?",
+    "answer": "JSON stands for JavaScript Object Notation. It is used to store and exchange data."
+  },
+  {
+    "question": "What is a variable?",
+    "answer": "A variable is a container used to store data."
+  },
+  {
+    "question": "What is a constant?",
+    "answer": "A constant is a value that cannot be changed after it is declared."
+  },
+  {
+    "question": "What is a function?",
+    "answer": "A function is a reusable block of code that performs a specific task."
+  },
+  {
+    "question": "What is an array?",
+    "answer": "An array stores multiple values in a single variable."
+  },
+  {
+    "question": "What is an object in JavaScript?",
+    "answer": "An object stores data as key-value pairs."
+  },
+  {
+    "question": "What is a loop?",
+    "answer": "A loop executes a block of code repeatedly."
+  },
+  {
+    "question": "What is an if statement?",
+    "answer": "It executes code when a specified condition is true."
+  },
+  {
+    "question": "What is a for loop?",
+    "answer": "A for loop repeats code a specific number of times."
+  },
+  {
+    "question": "What is a while loop?",
+    "answer": "A while loop repeats code until the condition becomes false."
+  },
+  {
+    "question": "What is a do while loop?",
+    "answer": "A do while loop executes the code at least once before checking the condition."
+  },
+  {
+    "question": "What is a string?",
+    "answer": "A string is a sequence of characters."
+  },
+  {
+    "question": "What is a number data type?",
+    "answer": "It is used to store numeric values."
+  },
+  {
+    "question": "What is a Boolean?",
+    "answer": "A Boolean has only two values: true or false."
+  },
+  {
+    "question": "What is null?",
+    "answer": "Null represents an empty or unknown value."
+  },
+  {
+    "question": "What is undefined?",
+    "answer": "Undefined means a variable has been declared but not assigned a value."
+  },
+  {
+    "question": "What is DOM?",
+    "answer": "DOM stands for Document Object Model. It represents the structure of an HTML page."
+  },
+  {
+    "question": "What is an event in JavaScript?",
+    "answer": "An event is an action such as a mouse click or key press."
+  },
+  {
+    "question": "What is a class in CSS?",
+    "answer": "A class is used to apply styles to multiple HTML elements."
+  },
+  {
+    "question": "What is an ID in HTML?",
+    "answer": "An ID uniquely identifies a single HTML element."
+  },
+  {
+    "question": "What is a form?",
+    "answer": "A form collects user input."
+  },
+  {
+    "question": "What is an input element?",
+    "answer": "An input element allows users to enter data."
+  },
+  {
+    "question": "What is a button?",
+    "answer": "A button is used to perform an action when clicked."
+  },
+  {
+    "question": "What is a hyperlink?",
+    "answer": "A hyperlink connects one webpage to another."
+  },
+  {
+    "question": "What is an image tag?",
+    "answer": "The img tag is used to display images in HTML."
+  },
+  {
+    "question": "What is a table?",
+    "answer": "A table displays data in rows and columns."
+  },
+  {
+    "question": "What is a list?",
+    "answer": "A list displays related items in order or without order."
+  },
+  {
+    "question": "What is responsive web design?",
+    "answer": "It makes web pages adapt to different screen sizes."
+  },
+  {
+    "question": "What is Bootstrap?",
+    "answer": "Bootstrap is a CSS framework for building responsive websites."
+  },
+  {
+    "question": "What is Git?",
+    "answer": "Git is a version control system."
+  },
+  {
+    "question": "What is GitHub?",
+    "answer": "GitHub is an online platform for hosting Git repositories."
+  },
+  {
+    "question": "What is npm?",
+    "answer": "npm is the Node Package Manager used to install packages."
+  },
+  {
+    "question": "What is a package?",
+    "answer": "A package is reusable code that can be installed using npm."
+  },
+  {
+    "question": "What is middleware in Express?",
+    "answer": "Middleware is a function that runs before the request reaches the route."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "API stands for Application Programming Interface. It allows applications to communicate."
+  },
+  {
+    "question": "What is GET method?",
+    "answer": "GET is used to retrieve data from the server."
+  },
+  {
+    "question": "What is POST method?",
+    "answer": "POST is used to send data to the server."
+  },
+  {
+    "question": "What is a route in Express?",
+    "answer": "A route defines how the server responds to a client request."
+  },
+  {
+    "question": "What is backend development?",
+    "answer": "Backend development handles server-side logic and data processing."
+  },
+  {
+    "question": "What is frontend development?",
+    "answer": "Frontend development creates the user interface of a website."
+  },
+  {
+    "question": "What is full stack development?",
+    "answer": "Full stack development includes both frontend and backend development."
+  },
+  {
+    "question": "What is debugging?",
+    "answer": "Debugging is the process of finding and fixing errors in code."
+  },
+  {
+    "question": "What is a syntax error?",
+    "answer": "A syntax error occurs when code does not follow programming language rules."
+  },
+  {
+    "question": "What is a logical error?",
+    "answer": "A logical error occurs when the program runs but produces incorrect output."
+  },
+  {
+    "question": "What is a compiler?",
+    "answer": "A compiler converts source code into machine code."
+  }
+]

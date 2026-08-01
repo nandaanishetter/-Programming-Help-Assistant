@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profile</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>💻 PHA</h2>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+<a href="topics.html">📚 Topics</a>
+<a href="history.html">📜 History</a>
+<a href="quiz.html">📝 Quiz</a>
+<a href="profile.html">👤 Profile</a>
+<a href="about.html">ℹ About</a>
+<a href="#" onclick="logout()">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="profile-card">
+
+<img src="https://ui-avatars.com/api/?name=User&background=4F46E5&color=fff&size=200"
+class="profile-img">
+
+<h2 id="userName"></h2>
+
+<p id="userEmail"></p>
+
+<hr>
+
+<div class="profile-info">
+
+<div class="info-box">
+<h3>📚 Topics</h3>
+<p>6</p>
+</div>
+
+<div class="info-box">
+<h3>📝 Quiz</h3>
+<p>10 Questions</p>
+</div>
+
+<div class="info-box">
+<h3>⭐ Best Score</h3>
+<p id="bestScore">0/10</p>
+</div>
+
+</div>
+
+<button onclick="editProfile()">✏ Edit Profile</button>
+
+<button class="logout-btn" onclick="logout()">
+🚪 Logout
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("userName").innerHTML=
+localStorage.getItem("username");
+
+document.getElementById("userEmail").innerHTML=
+localStorage.getItem("email");
+
+function logout(){
+
+localStorage.clear();
+
+window.location="login.html";
+
+}
+
+function editProfile(){
+
+alert("Edit Profile Coming Soon");
+
+}
+
+</script>
+
+</body>
+
+</html>
